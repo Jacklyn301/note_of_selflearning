@@ -1,5 +1,5 @@
 ---
-title: curiosity kills the cat--6 cases of unusual suicide
+title: curiosity kills the cat--5 cases of unusual suicide
 
 ---
 
