@@ -103,7 +103,7 @@ title: curiosity kills the cat--Normal male infant sex-reassigned as a girl
 - 但當小女孩小時候脫下內褲扔到籬笆外時，母親立刻「給她屁股來了一下」，並教育她「乖女孩不可以這樣做」
 
 > - *"I've never had a problem with her. She did once when she was little, she took off her panties and threw them over the fence. And she didn't have no panties on."*
-> - *"But I just, I gave her a little swat on the rear, and I told her that nice little gifts didn't do that, and she should keep her pants on... And she didn't take them off after that."*
+> - *"But I just, I gave her a little swat on the rear, and I told her that nice little girls didn't do that, and she should keep her pants on... And she didn't take them off after that."*
 
 
 ### Money 眼中「完美的女性化」（？）
